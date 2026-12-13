@@ -108,3 +108,7 @@ For a manual browser pass, ride Golden Hour, pause mid-jump, retry from a checkp
 ## Credits
 
 Game, procedural illustrations, and synthesized audio created for Dustline. Barlow and Barlow Condensed by the Barlow Project Authors, bundled under the SIL Open Font License in `public/fonts/OFL.txt`. Planck.js is distributed under its MIT license.
+
+## License
+
+The code is MIT, see `LICENSE`. The Barlow fonts in `public/fonts/` keep their own license (`public/fonts/OFL.txt`).
